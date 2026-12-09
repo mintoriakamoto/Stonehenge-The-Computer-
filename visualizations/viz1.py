@@ -3,7 +3,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import os
-os.makedirs("/home/xander/stonehenge_repo/visualizations", exist_ok=True)
+HERE = os.path.dirname(os.path.abspath(__file__))
+os.makedirs(HERE, exist_ok=True)
 print("Creating visualizations...")
 fig, ax = plt.subplots(figsize=(16, 6))
 stages = [
@@ -24,6 +25,6 @@ plt.yticks([])
 plt.gca().invert_xaxis()
 plt.grid(axis="x", alpha=0.3)
 plt.tight_layout()
-plt.savefig("/home/xander/stonehenge_repo/visualizations/01_chronology.png", dpi=300, bbox_inches="tight")
+plt.savefig(os.path.join(HERE, "01_chronology.png"), dpi=300, bbox_inches="tight")
 plt.close()
 print("1/12: Chronology done")
