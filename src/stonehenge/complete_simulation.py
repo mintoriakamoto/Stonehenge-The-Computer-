@@ -366,7 +366,7 @@ class StonehengeSimulation:
         print("Simulation complete. Results saved.")
         return output
 
-if __name__ == '__main__':
+def main():
     sim = StonehengeSimulation()
     output = sim.run_all()
     
@@ -382,3 +382,7 @@ if __name__ == '__main__':
     print(f"Match: {output['results']['bluestone_fatigue']['match']}")
     print(f"Neural coupling PAC MI: {output['results']['neural_coupling']['theta_gamma_pac_mi']}")
     print(f"HRV coherence: {output['results']['neural_coupling']['hrv_coherence_0_1hz']}")
+
+
+if __name__ == "__main__":
+    main()
